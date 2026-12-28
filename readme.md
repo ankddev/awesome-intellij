@@ -107,6 +107,7 @@ IDEs by 3rd-party developers.
 - [Randomness](https://plugins.jetbrains.com/plugin/9836-randomness) - Insert random numbers, UUIDs, names, IP addresses, and much more.
 - [String Manipulation](https://plugins.jetbrains.com/plugin/2162-string-manipulation) - Manipulate with strings.
 - [GBrowser](https://plugins.jetbrains.com/plugin/14458-gbrowser) - Embedded web browser window within your IDE.
+- [Sheet Bench](https://github.com/hakuitachi/sheet-bench) - View Excel .xlsx and .xlsm workbooks inside IntelliJ-based IDEs.
 
 ### Tools integration
 
